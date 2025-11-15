@@ -1,0 +1,11 @@
+Timings:
+
+Without Cinebench running:
+
+-Single-threaded: 0.476 seconds
+-Multi-threaded: 0.324 seconds
+
+With Cinebench running:
+
+-Single-Threaded: 2.255 seconds
+-Multi-Threaded: 1.507 seconds

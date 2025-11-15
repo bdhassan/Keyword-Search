@@ -1,0 +1,47 @@
+bidal@neela:~/CS1735/ThreadAssignment$ java threads s here love said be open fortnite fish wine
+----- Single Thread -----
+Found 6247 lines that contain here
+Found 590 lines that contain love
+Found 3917 lines that contain said
+Found 16818 lines that contain be
+Found 303 lines that contain open
+Found 0 lines that contain fortnite
+Found 73 lines that contain fish
+Found 289 lines that contain wine
+Execution Time 0.476 seconds: 
+bidal@neela:~/CS1735/ThreadAssignment$ java threads m here love said be open
+ fortnite fish wine
+----- Multi Threads -----
+Found 16818 lines that contain be
+Found 6247 lines that contain here
+Found 0 lines that contain fortnite
+Found 73 lines that contain fish
+Found 303 lines that contain open
+Found 590 lines that contain love
+Found 289 lines that contain wine
+Found 3917 lines that contain said
+Execution Time 0.324 seconds: 
+bidal@neela:~/CS1735/ThreadAssignment$ java threads s here love said be open
+ fortnite fish wine
+----- Single Thread -----
+Found 6247 lines that contain here
+Found 590 lines that contain love
+Found 3917 lines that contain said
+Found 16818 lines that contain be
+Found 303 lines that contain open
+Found 0 lines that contain fortnite
+Found 73 lines that contain fish
+Found 289 lines that contain wine
+Execution Time 2.255 seconds: 
+bidal@neela:~/CS1735/ThreadAssignment$ java threads m here love said be open
+ fortnite fish wine
+----- Multi Threads -----
+Found 73 lines that contain fish
+Found 590 lines that contain love
+Found 16818 lines that contain be
+Found 6247 lines that contain here
+Found 303 lines that contain open
+Found 0 lines that contain fortnite
+Found 289 lines that contain wine
+Found 3917 lines that contain said
+Execution Time 1.507 seconds: 
